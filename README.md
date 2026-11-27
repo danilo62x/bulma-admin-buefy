@@ -6,8 +6,6 @@
 
 Bulma Admin / Buefy is an admin dashboard template built with Vue 3, Buefy and Bulma. It ships 25 views (dashboard, auth flow, apps, utility pages and a public landing page), a light and dark theme, three languages and mock authentication, so you can click through the whole product before writing any backend code. State lives in Pinia stores, routing in Vue Router, and everything is typed with TypeScript.
 
-Live preview: https://template.dev.br/preview/bulma-admin-buefy/
-
 ## Views included
 
 25 route views in `src/views/`:
@@ -113,11 +111,7 @@ This repo is one of five implementations of the same Bulma admin layout. Each on
 - Laravel 11 + Blade: https://github.com/danilo62x/bulma-admin-laravel
 - Static HTML: https://github.com/danilo62x/bulma-admin-html
 
-The full catalog of free and paid templates is at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=bulma-admin-buefy
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 

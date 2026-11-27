@@ -6,8 +6,6 @@
 
 Bulma Admin / Buefy é um template de painel administrativo construído com Vue 3, Buefy e Bulma. Traz 25 views (dashboard, fluxo de autenticação, apps, páginas utilitárias e uma landing page pública), tema claro e escuro, três idiomas e autenticação simulada, então dá para navegar pelo produto inteiro antes de escrever qualquer backend. O estado fica em stores Pinia, as rotas no Vue Router, e tudo é tipado com TypeScript.
 
-Preview ao vivo: https://template.dev.br/preview/bulma-admin-buefy/
-
 ## Views incluídas
 
 25 views de rota em `src/views/`:
@@ -113,11 +111,7 @@ Este repositório é uma das cinco implementações do mesmo layout admin em Bul
 - Laravel 11 + Blade: https://github.com/danilo62x/bulma-admin-laravel
 - HTML estático: https://github.com/danilo62x/bulma-admin-html
 
-O catálogo completo de templates gratuitos e pagos está em https://template.dev.br
-
-## Apoie o projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele economizou seu tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=bulma-admin-buefy
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
